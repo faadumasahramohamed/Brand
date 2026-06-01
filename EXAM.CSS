@@ -1,0 +1,111 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+background-color: rgb(248, 235, 235);
+}
+
+/* Navbar */
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 20px 60px;
+background-color: white;
+}
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    color: rgb(10, 100, 10);
+}
+nav ul {
+display: flex;
+list-style: none;
+gap: 20px;
+}
+nav a {
+    margin: 0px 15px;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+button{
+    background-color: rgb(11, 82, 11);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+/* Hero Section */
+.hero{
+text-align: center;
+padding: 100px 20px;
+background-color: rgb(234, 231, 231);
+}
+
+.hero h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    max-width: 700px;
+    margin: auto;
+    font-size: 22px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+/* Offers Section */
+.offer {
+    padding: 80px 40px;
+    text-align: center;
+    background-color: white;
+align-items: center;
+
+}
+.offers h2{
+    font-size: 45px;
+    margin-bottom: 50px;
+    text-align: center;
+    margin-top: 20px;
+}
+.card{
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+.cards-container{
+display: flex;
+justify-content: space-around;
+gap: 30px;
+flex-wrap: wrap;
+}
+
+.card{
+    margin-bottom: 20px;
+  background-color: white;
+  border: 1px;
+  width: 300px;
+  text-align: center;
+  padding: 40px 30px;
+  border-radius: 15px;
+}
+
+.card h3 {
+  font-size: 32px;
+  margin-bottom: 15px;
+
+}
+
+.card p {
+  font-size: 18px;
+  line-height: 1.6;
+}
